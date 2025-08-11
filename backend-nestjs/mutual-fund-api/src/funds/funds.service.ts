@@ -19,13 +19,13 @@ export class FundsService {
     // Apply filters
     if (query.category) {
       funds = funds.filter(fund => 
-        fund.category.toLowerCase().includes(query.category.toLowerCase())
+        fund.category?.toLowerCase().includes(query.category!.toLowerCase())
       );
     }
 
     if (query.fundHouse) {
       funds = funds.filter(fund => 
-        fund.fund_house.toLowerCase().includes(query.fundHouse.toLowerCase())
+        fund.fund_house?.toLowerCase().includes(query.fundHouse!.toLowerCase())
       );
     }
 
