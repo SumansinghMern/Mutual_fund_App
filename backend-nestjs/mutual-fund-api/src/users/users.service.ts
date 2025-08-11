@@ -26,7 +26,7 @@ export class UsersService {
     };
   }
 
-  async findById(id: string): Promise<User> {
+  async findById(id: string): Promise<User | null> {
     return this.userModel.findOne({ id }).exec();
   }
 }
