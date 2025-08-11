@@ -425,7 +425,7 @@ const App = () => {
                   <SelectValue placeholder="Filter by category" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="">All Categories</SelectItem>
+                  <SelectItem value="all">All Categories</SelectItem>
                   {categories.slice(0, 10).map((category) => (
                     <SelectItem key={category} value={category}>
                       {category.replace('Open Ended Schemes', '').substring(0, 50)}...
