@@ -101,7 +101,7 @@ const App = () => {
       );
     }
 
-    if (selectedCategory) {
+    if (selectedCategory && selectedCategory !== 'all') {
       filtered = filtered.filter(fund => fund.category === selectedCategory);
     }
 
